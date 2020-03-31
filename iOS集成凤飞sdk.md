@@ -1,4 +1,4 @@
-#### 一、注册账户
+![](http://atwiki.staff.ifeng.com/Public/Uploads/2020-03-06/5e61d116912a1.png)#### 一、注册账户
 
 * 登录 http://admin.vipads.com.cn 注册凤飞开发者账号
 
@@ -32,7 +32,7 @@
 
 >项目中集成聚合SDK非常方便，从网站获取压缩包，解压完毕。您将在Finder中看到解压后的解压文件夹。 用Xcode中打开您的工程，把FFAdSDK文件夹拖到本地工程中，选择“Copy items if needed”，如下图:
 
-<img src="http://atwiki.staff.ifeng.com/server/../Public/Uploads/2020-03-06/5e61d116912a1.png" width="75%">
+<img src="![](http://atwiki.staff.ifeng.com/Public/Uploads/2020-03-06/5e61d116912a1.png)" width="75%">
 
 * ##### 配置Xcode
 
