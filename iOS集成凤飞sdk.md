@@ -30,9 +30,7 @@
 
 * ##### 集成SDK
 
->项目中集成聚合SDK非常方便，从网站获取压缩包，解压完毕。您将在Finder中看到解压后的解压文件夹。 用Xcode中打开您的工程，把FFAdSDK文件夹拖到本地工程中，选择“Copy items if needed”，如下图:
-
-<img src="![](http://atwiki.staff.ifeng.com/Public/Uploads/2020-03-06/5e61d116912a1.png)" width="75%">
+>项目中集成聚合SDK非常方便，从网站获取压缩包，解压完毕。您将在Finder中看到解压后的解压文件夹。 用Xcode中打开您的工程，把FFAdSDK文件夹拖到本地工程中，选择“Copy items if needed”;
 
 * ##### 配置Xcode
 
@@ -40,24 +38,24 @@
  在工程中添加 FFAdSDK以及各广告依赖的 framework如下
  
  ```objc
-libsqlite3.tbd										ImageIO.framework 
-libz.tbd												MediaPlayer.framework
-libc++.tbd											MessageUI.framework
-Metal.framework								  QuartzCore.framework
-MapKit.framework							    EventKit.framework
-MobileCoreServices.framework			  EventKitUI.framework
-libstdc++.tbd 									   Foundation.framework
-PassKit.framework 							   Security.framework
-Social.framework								  StoreKit.framework
-AudioToolbox.framework					   SystemConfiguration.framework
-AddressBook.framework 					   UIKit.framework
-AVFoundation.framework					  Twitter.framework
-AdSupport.framewok							AssetsLibrary.framework
-CoreGraphics.framework 					 Accounts.framework
-CoreLocation.framework					  WebKit.framework
-CoreMedia.framework						   libxml2.tbd
-CoreMotion.framework						 libz.1.2.5.tbd
-CoreTelephony.framework 				   libresolv.tbd
+libsqlite3.tbd                   ImageIO.framework 
+libz.tbd			 MediaPlayer.framework
+libc++.tbd                       MessageUI.framework
+Metal.framework                  QuartzCore.framework
+MapKit.framework		 EventKit.framework
+MobileCoreServices.framework	 EventKitUI.framework
+libstdc++.tbd                    Foundation.framework
+PassKit.framework                Security.framework
+Social.framework	         StoreKit.framework
+AudioToolbox.framework	         SystemConfiguration.framework
+AddressBook.framework 		 UIKit.framework
+AVFoundation.framework		 Twitter.framework
+AdSupport.framewok		 AssetsLibrary.framework
+CoreGraphics.framework 		 Accounts.framework
+CoreLocation.framework		 WebKit.framework
+CoreMedia.framework		 libxml2.tbd
+CoreMotion.framework		 libz.1.2.5.tbd
+CoreTelephony.framework 	 libresolv.tbd
 CoreVideo.framework 
  ```
 
