@@ -28,6 +28,12 @@
 
 >项目中集成聚合SDK非常方便，从网站获取压缩包，解压完毕。您将在Finder中看到解压后的解压文件夹。 用Xcode中打开您的工程，把FFAdSDK文件夹拖到本地工程中，选择“Copy items if needed”;
 
+* ##### 运行环境配置
+
+> 支持系统 iOS 8.0 及以上;
+SDK编译环境 Xcode 9.3;
+支持架构：i386, x86-64, armv7, armv7s, arm64
+
 * ##### 配置Xcode
 
 >在项目设置中设置Other Linker Flags的值，并添加“-ObjC”标志；
