@@ -10,6 +10,7 @@
 |  ----  | ----  |
 |  FFAdSDK  | 必须要引入该文件夹中的所有文件；required  |
 |FFAdSDKModule| 广告类型支持模块，可根据自己支持模块进行导入;optional|
+|FFAdThirdPartyModule| 网盟支持模块，可根据自己支持模块进行导入;optional|
 |FFThirdPartySDK|引入你需要集成的第三方平台的sdk; optional|
 
 * ##### Example: 
@@ -19,8 +20,9 @@
 |  文件夹名称   | 选择导入libs（required ）  |
 |  ----  | ----  |
 |FFAdSDK|FFAdSDK.framework <br> FFAdSDK.bundle|
-|FFAdSDKModule|FFAdSplash.framework <br> FFAdNative.framework <br> FFAdRewardVideo.framework <br> FFAdFullScreen.framework <br>FFAdTTAdapter.framework<br>FFAdMobvistaAdapter.framework|
-|FFAdSDK|BUAdSDK.framework <br> BUAdSDK.bundle  <br> MTGSDK.framework <br> MTGSDKInterstitialVideo.framework <br> MTGSDKReward.framework|
+|FFAdSDKModule|FFAdSplash.framework <br> FFAdNative.framework <br> FFAdRewardVideo.framework <br> FFAdFullScreen.framework|
+|FFAdThirdPartyModule|FFAdTTAdapter.framework<br>FFAdMobvistaAdapter.framework|
+|FFThirdPartySDK|BUAdSDK.framework <br> BUAdSDK.bundle  <br> MTGSDK.framework <br> MTGSDKInterstitialVideo.framework <br> MTGSDKReward.framework|
 
 * ##### 集成SDK
 
