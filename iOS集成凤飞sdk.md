@@ -25,6 +25,7 @@
 |FFThirdPartySDK|// 穿山甲sdk<br>BUAdSDK.framework <br> BUAdSDK.bundle  <br> // Mobvista sdk <br>MTGSDK.framework <br> MTGSDKInterstitialVideo.framework <br> MTGSDKReward.framework|
 
 * 飞凤广告形式包和第三方适配包注释：
+
 |  文件夹名称   | 备注  |
 |  ----  | ----  |
 |  FFAdSDKModule  | FFAdBanner.framework // banner 广告 <br> FFAdDrawVideo.framework // 竖版视频广告 <br> FFAdExpress.framework // 模板信息广告 <br> FFAdFullScreen.framework // 全屏视频广告 <br>  FFAdInsert.framework // 插屏广告 <br> FFAdNative.framework // 自渲染广告 <br> FFAdRewardVideo.framework // 激励视频广告 <br> FFAdSplash.framework // 开屏广告 <br> FFAdStickVideo.framework // 贴片广告 |
