@@ -19,10 +19,10 @@
  
 |  文件夹名称   | 选择导入libs（required ）  |
 |  ----  | ----  |
-|FFAdSDK|FFAdSDK.framework <br> FFAdSDK.bundle|
-|FFAdSDKModule|FFAdSplash.framework <br> FFAdNative.framework <br> FFAdRewardVideo.framework <br> FFAdFullScreen.framework|
-|FFAdThirdPartyModule|FFAdTTAdapter.framework<br>FFAdMobvistaAdapter.framework|
-|FFThirdPartySDK|BUAdSDK.framework <br> BUAdSDK.bundle  <br> MTGSDK.framework <br> MTGSDKInterstitialVideo.framework <br> MTGSDKReward.framework|
+|FFAdSDK|FFAdSDK.framework //凤飞sdk <br> FFAdSDK.bundle //凤飞资源包|
+|FFAdSDKModule|FFAdSplash.framework  //开屏广告 <br> FFAdNative.framework  //自渲染广告 <br> FFAdRewardVideo.framework  // 激励视频广告<br> FFAdFullScreen.framework  // 全屏视频广告|
+|FFAdThirdPartyModule|FFAdTTAdapter.framework //穿山甲sdk 适配包 <br>FFAdMobvistaAdapter.framework // mobvistas dk 适配包|
+|FFThirdPartySDK|// 穿山甲sdk<br>BUAdSDK.framework <br> BUAdSDK.bundle  <br> // Mobvista sdk <br>MTGSDK.framework <br> MTGSDKInterstitialVideo.framework <br> MTGSDKReward.framework|
 
 * ##### 集成SDK
 
