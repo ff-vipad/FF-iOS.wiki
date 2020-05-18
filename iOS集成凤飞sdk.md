@@ -19,11 +19,16 @@
  
 |  文件夹名称   | 选择导入libs（required ）  |
 |  ----  | ----  |
-|FFAdSDK|FFAdSDK.framework >//凤飞sdk <br> FFAdSDK.bundle //凤飞资源包|
+|FFAdSDK|FFAdSDK.framework //凤飞sdk <br> FFAdSDK.bundle //凤飞资源包|
 |FFAdSDKModule|FFAdSplash.framework  //开屏广告 <br> FFAdNative.framework  //自渲染广告 <br> FFAdRewardVideo.framework  // 激励视频广告<br> FFAdFullScreen.framework  // 全屏视频广告|
 |FFAdThirdPartyModule|FFAdTTAdapter.framework //穿山甲sdk 适配包 <br>FFAdMobvistaAdapter.framework // mobvistas dk 适配包|
 |FFThirdPartySDK|// 穿山甲sdk<br>BUAdSDK.framework <br> BUAdSDK.bundle  <br> // Mobvista sdk <br>MTGSDK.framework <br> MTGSDKInterstitialVideo.framework <br> MTGSDKReward.framework|
 
+* 飞凤广告形式包和第三方适配包注释：
+|  文件夹名称   | 备注  |
+|  ----  | ----  |
+|  FFAdSDKModule  | FFAdBanner.framework // banner 广告 <br> FFAdDrawVideo.framework // 竖版视频广告 <br> FFAdExpress.framework // 模板信息广告 <br> FFAdFullScreen.framework // 全屏视频广告 <br>  FFAdInsert.framework // 插屏广告 <br> FFAdNative.framework // 自渲染广告 <br> FFAdRewardVideo.framework // 激励视频广告 <br> FFAdSplash.framework // 开屏广告 <br> FFAdStickVideo.framework // 贴片广告 |
+|  FFAdThirdPartyModule  | FFAdAdmobAdapter.framework // 谷歌 sdk 适配包 <br> FFAdBaiduAdapter.framework // 百度 sdk 适配包 <br>  FFAdGDTAdapter.framework // 广点 sdk 适配包 <br> FFAdInMobiAdapter.framework // inmobi sdk 适配包 <br> FFAdMobvistaAdapter.framework // mobvista sdk 适配包 <br> FFAdSigmobAdapter.framework // sigmob sdk 适配包 <br> FFAdTTAdapter.framework // 穿山甲 sdk 适配包 |
 * ##### 集成SDK
 
 >项目中集成聚合SDK非常方便，从网站获取压缩包，解压完毕。您将在Finder中看到解压后的解压文件夹。 用Xcode中打开您的工程，把FFAdSDK文件夹拖到本地工程中，选择“Copy items if needed”;
