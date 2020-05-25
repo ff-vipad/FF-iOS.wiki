@@ -70,7 +70,7 @@ CoreVideo.framework
 * ##### Xcode info.plist相关配置
 
 ```objc
-/** Allow Arbitrary Loads 修改值为 YES,SDK支持HTTPS，但广告主素材存在非HTTPS */
+/** AllowArbitraryLoads修改值为YES,SDK支持HTTPS,有广告主素材存在非HTTPS情况 */
 <key>NSAppTransportSecurity</key>
    <dict>
    <key>NSAllowsArbitraryLoads</key>
