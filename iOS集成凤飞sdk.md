@@ -64,7 +64,7 @@ CoreLocation.framework		 WebKit.framework
 CoreMedia.framework		 libxml2.tbd
 CoreMotion.framework		 libz.1.2.5.tbd
 CoreTelephony.framework 	 libresolv.tbd
-CoreVideo.framework 
+CoreVideo.framework              libbz2.tbd
  ```
 
 * ##### Xcode info.plist相关配置
